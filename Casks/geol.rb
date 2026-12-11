@@ -2,7 +2,7 @@ cask "geol" do
   name "geol"
   desc "geol, the cli to efficiently display product end-of-life dates in your terminal using the endoflife.date API."
   homepage "https://github.com/opt-nc/geol"
-  version "2.28.0"
+  version "2.29.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -18,12 +18,12 @@ cask "geol" do
     on_intel do
       url "https://github.com/opt-nc/geol/releases/download/v#{version}/geol_Darwin_x86_64.tar.gz",
         using: :homebrew_curl
-      sha256 "a363074833146b87fccb86bdc12ff64aadce3192f2f3187c1a493ffe80b5adcb"
+      sha256 "8afecfe011397d538ac1ddb10a54c95e9495b3b4bb5ef8e7df25fb9488f58f30"
     end
     on_arm do
       url "https://github.com/opt-nc/geol/releases/download/v#{version}/geol_Darwin_arm64.tar.gz",
         using: :homebrew_curl
-      sha256 "9cf23c36c17cacd28e08abde0fa97af732f71085c678483df14abf2f21ddf0b0"
+      sha256 "54999c4b6244741f8e62e29b9baaa0dfdf77375f0ccbed26f2720dfbe056dfab"
     end
   end
 
@@ -31,12 +31,12 @@ cask "geol" do
     on_intel do
       url "https://github.com/opt-nc/geol/releases/download/v#{version}/geol_Linux_x86_64.tar.gz",
         using: :homebrew_curl
-      sha256 "8ec93bcce842db1e39d0b96ce0e50ee337162848dd37b267edd724012641304b"
+      sha256 "17955538fa83b2f0eab4eff46c7cccbbe54a63f3a585cd5c5e558a3c82c9a3a2"
     end
     on_arm do
       url "https://github.com/opt-nc/geol/releases/download/v#{version}/geol_Linux_arm64.tar.gz",
         using: :homebrew_curl
-      sha256 "fc39eee069aab97b3511a9ed0302efb1eafeab207c33b0fccdaedfe4ba32150f"
+      sha256 "29f0ba47561c5a1d1bae2964f382385f18fd1188b83f63e8e2e38f45d07b5c2a"
     end
   end
 
